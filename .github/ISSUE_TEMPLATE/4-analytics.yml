@@ -1,0 +1,38 @@
+name: 📊 Analytics
+description: Events, properties, and PostHog dashboards
+title: "📊 Analytics: <event or dashboard>"
+type: Analytics
+body:
+  - type: markdown
+    attributes:
+      value: Start the title with the repo's emoji (💎 server, 🍎 iOS, 🤖 Android, 🕸️ web, 👻 SpiffyGhost ID, 🪄 Arcana, 📰 Quotidian, 🗺️ roadmap).
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: What we want to learn, in plain words.
+    validations:
+      required: true
+  - type: textarea
+    id: events
+    attributes:
+      label: Events and properties
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: Where each fires
+  - type: input
+    id: dashboard
+    attributes:
+      label: Dashboard it feeds
+  - type: checkboxes
+    id: done
+    attributes:
+      label: Definition of done
+      options:
+        - label: Events defined in Arcana's analytics-events.yml
+        - label: Fires on every platform that has the screen
+        - label: Visible on its PostHog dashboard
+        - label: Checklist fully ticked

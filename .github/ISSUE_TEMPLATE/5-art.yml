@@ -1,0 +1,45 @@
+name: 🎨 Art
+description: "Assets: icons, illustrations, animations, store art"
+title: "🎨 Art: <asset>"
+type: Art
+body:
+  - type: markdown
+    attributes:
+      value: Start the title with the repo's emoji (💎 server, 🍎 iOS, 🤖 Android, 🕸️ web, 👻 SpiffyGhost ID, 🪄 Arcana, 📰 Quotidian, 🗺️ roadmap).
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: The asset, in plain words.
+    validations:
+      required: true
+  - type: textarea
+    id: where
+    attributes:
+      label: Where it appears
+    validations:
+      required: true
+  - type: textarea
+    id: purpose
+    attributes:
+      label: Purpose
+  - type: textarea
+    id: formats
+    attributes:
+      label: Sizes and formats
+  - type: dropdown
+    id: variants
+    attributes:
+      label: Light and dark variants
+      options:
+        - One asset for both
+        - Separate light and dark
+  - type: checkboxes
+    id: done
+    attributes:
+      label: Definition of done
+      options:
+        - label: Delivered in every size and format listed
+        - label: Added to Arcana (icons) or each app's assets
+        - label: In use on every platform that shows it
+        - label: Checklist fully ticked

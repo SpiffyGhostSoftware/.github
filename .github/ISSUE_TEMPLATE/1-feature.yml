@@ -1,0 +1,36 @@
+name: ✨ Feature
+description: Something users or testers can see or do
+title: "✨ <Area>: <what it does>"
+type: Feature
+body:
+  - type: markdown
+    attributes:
+      value: Start the title with the repo's emoji (💎 server, 🍎 iOS, 🤖 Android, 🕸️ web, 👻 SpiffyGhost ID, 🪄 Arcana, 📰 Quotidian, 🗺️ roadmap).
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: What it does, in plain words.
+    validations:
+      required: true
+  - type: textarea
+    id: states
+    attributes:
+      label: Screen states
+      description: Every state the screen can be in, listed before the API contract.
+  - type: checkboxes
+    id: done
+    attributes:
+      label: Definition of done
+      options:
+        - label: "Server: RSpec green, with rswag specs matching the Arcana schemas"
+        - label: "Arcana updated: schemas, strings, enums, analytics events"
+        - label: Strings in English, Spanish, and French
+        - label: Snapshots of every state, on phone and tablet sizes
+        - label: Analytics events fire on every platform
+        - label: Ads placed in any new lists
+        - label: Paid and free tiers behave as decided; child accounts never see ads
+        - label: If the feature is paid-only, free users see an upsell at the gate
+        - label: Demo trips show the feature
+        - label: CI green
+        - label: Checklist fully ticked

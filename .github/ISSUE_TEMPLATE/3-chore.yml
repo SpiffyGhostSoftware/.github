@@ -1,0 +1,22 @@
+name: 🧹 Chore
+description: Tooling, dependencies, CI, infrastructure
+title: "🧹 CHORE: <what changes>"
+type: Chore
+body:
+  - type: markdown
+    attributes:
+      value: Start the title with the repo's emoji (💎 server, 🍎 iOS, 🤖 Android, 🕸️ web, 👻 SpiffyGhost ID, 🪄 Arcana, 📰 Quotidian, 🗺️ roadmap).
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: What changes and why, in plain words.
+    validations:
+      required: true
+  - type: checkboxes
+    id: done
+    attributes:
+      label: Definition of done
+      options:
+        - label: CI green
+        - label: Checklist fully ticked

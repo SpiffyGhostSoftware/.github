@@ -1,0 +1,50 @@
+name: 🐛 Bug
+description: Something that behaves wrong
+title: "🐛 Bug: <what's wrong, in plain words>"
+type: Bug
+body:
+  - type: markdown
+    attributes:
+      value: Start the title with the repo's emoji (💎 server, 🍎 iOS, 🤖 Android, 🕸️ web, 👻 SpiffyGhost ID, 🪄 Arcana, 📰 Quotidian, 🗺️ roadmap).
+  - type: textarea
+    id: scope
+    attributes:
+      label: Scope
+      description: The bug, in plain words.
+    validations:
+      required: true
+  - type: textarea
+    id: actual
+    attributes:
+      label: What happens
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What should happen
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+  - type: checkboxes
+    id: platforms
+    attributes:
+      label: Platforms affected
+      options:
+        - label: Server
+        - label: iOS
+        - label: Android
+        - label: Web
+  - type: checkboxes
+    id: done
+    attributes:
+      label: Definition of done
+      options:
+        - label: A test that reproduces the bug fails before the fix and passes after
+        - label: Fixed on every affected platform
+        - label: Demo trips updated if the bug shows up there
+        - label: CI green
+        - label: Checklist fully ticked
