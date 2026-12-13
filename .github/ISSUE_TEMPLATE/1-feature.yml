@@ -22,7 +22,7 @@ body:
         - label: "No product names, branding, or product-specific behavior; anything product-specific comes from configuration"
         - label: "Works for a second product or a client's app"
         - label: "Public API documented (rswag for servers, doc comments for packages)"
-        - label: "For gems and packages: README updated and a CHANGELOG entry for the new version tag"
+        - label: "For gems and packages: README updated and CHANGELOG lines under Unreleased; the gem's last ticket for a release turns them into the new version and tags it"
         - label: "Strings in every supported language"
         - label: "Any email it sends is styled per app"
         - label: "Analytics events fire"
