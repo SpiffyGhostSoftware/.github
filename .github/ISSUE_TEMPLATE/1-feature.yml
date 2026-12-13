@@ -1,11 +1,11 @@
-name: ✨ Feature
+name: 🎁 Feature
 description: Something users or testers can see or do
-title: "✨ <Area>: <what it does>"
+title: "🎁 <Area>: <what it does>"
 type: Feature
 body:
   - type: markdown
     attributes:
-      value: Start the title with the repo's emoji (💎 server, 🍎 iOS, 🤖 Android, 🕸️ web, 👻 SpiffyGhost ID, 🪄 Arcana, 📰 Quotidian, 🗺️ roadmap).
+      value: Start the title with the repo's emoji (🗺️ roadmap, 👻 SpiffyGhost, 💥 Erreur, 🔑 VéritéSG, 🙋‍♀️ Témoignage, 🍇 Pamplemousse, 📰 Quotidian, 🪄 Arcana, 💎 server, 🍎 iOS, 🤖 Android, 🕸️ web).
   - type: textarea
     id: scope
     attributes:
